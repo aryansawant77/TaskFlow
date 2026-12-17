@@ -1,0 +1,154 @@
+/* TaskFlow Design System Tokens — Light & Dark Modes */
+
+:root {
+  /* Brand Colors */
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-light: #eef2ff;
+  --color-primary-subtle: #e0e7ff;
+  --color-primary-foreground: #ffffff;
+
+  /* Surface & Background Colors */
+  --color-bg-app: #f8fafc;
+  --color-bg-sidebar: #ffffff;
+  --color-bg-card: #ffffff;
+  --color-bg-input: #ffffff;
+  --color-bg-hover: #f1f5f9;
+
+  /* Text Colors */
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748b;
+
+  /* Border Colors */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Semantic Status Colors */
+  --color-success: #059669;
+  --color-success-bg: #ecfdf5;
+  --color-success-border: #a7f3d0;
+
+  --color-warning: #d97706;
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fde68a;
+
+  --color-danger: #dc2626;
+  --color-danger-bg: #fef2f2;
+  --color-danger-border: #fecaca;
+
+  --color-info: #2563eb;
+  --color-info-bg: #eff6ff;
+  --color-info-border: #bfdbfe;
+
+  /* Task Priority Semantic Tokens */
+  --color-priority-high-text: #dc2626;
+  --color-priority-high-bg: #fef2f2;
+  --color-priority-high-border: #fecaca;
+
+  --color-priority-medium-text: #d97706;
+  --color-priority-medium-bg: #fffbeb;
+  --color-priority-medium-border: #fde68a;
+
+  --color-priority-low-text: #059669;
+  --color-priority-low-bg: #ecfdf5;
+  --color-priority-low-border: #a7f3d0;
+
+  /* Spacing System */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-input: 10px;
+  --radius-button: 10px;
+  --radius-card: 16px;
+  --radius-modal: 20px;
+  --radius-pill: 9999px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 250px;
+  --sidebar-compact-width: 76px;
+  --navbar-height: 72px;
+  --content-padding-desktop: 28px;
+  --content-padding-tablet: 20px;
+  --content-padding-mobile: 16px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06), 0 2px 4px rgba(15, 23, 42, 0.04);
+
+  /* Focus Ring */
+  --focus-ring-color: rgba(79, 70, 229, 0.35);
+}
+
+.dark {
+  /* Brand Colors */
+  --color-primary: #818cf8;
+  --color-primary-hover: #a5b4fc;
+  --color-primary-light: rgba(129, 140, 248, 0.14);
+  --color-primary-subtle: rgba(129, 140, 248, 0.22);
+  --color-primary-foreground: #0f172a;
+
+  /* Surface & Background Colors */
+  --color-bg-app: #0f172a;
+  --color-bg-sidebar: #111827;
+  --color-bg-card: #1e293b;
+  --color-bg-input: #1e293b;
+  --color-bg-hover: #334155;
+
+  /* Text Colors */
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+
+  /* Border Colors */
+  --color-border: #334155;
+  --color-border-strong: #475569;
+
+  /* Dark-Mode Semantic Status Colors */
+  --color-success: #34d399;
+  --color-success-bg: rgba(16, 185, 129, 0.14);
+  --color-success-border: rgba(52, 211, 153, 0.3);
+
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(245, 158, 11, 0.14);
+  --color-warning-border: rgba(251, 191, 36, 0.3);
+
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(239, 68, 68, 0.15);
+  --color-danger-border: rgba(248, 113, 113, 0.3);
+
+  --color-info: #60a5fa;
+  --color-info-bg: rgba(59, 130, 246, 0.15);
+  --color-info-border: rgba(96, 165, 250, 0.3);
+
+  /* Dark-Mode Task Priority Semantic Tokens */
+  --color-priority-high-text: #f87171;
+  --color-priority-high-bg: rgba(239, 68, 68, 0.15);
+  --color-priority-high-border: rgba(248, 113, 113, 0.3);
+
+  --color-priority-medium-text: #fbbf24;
+  --color-priority-medium-bg: rgba(245, 158, 11, 0.14);
+  --color-priority-medium-border: rgba(251, 191, 36, 0.3);
+
+  --color-priority-low-text: #34d399;
+  --color-priority-low-bg: rgba(16, 185, 129, 0.14);
+  --color-priority-low-border: rgba(52, 211, 153, 0.3);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(2, 6, 23, 0.35);
+  --shadow-sm: 0 1px 3px rgba(2, 6, 23, 0.45), 0 1px 2px rgba(2, 6, 23, 0.3);
+  --shadow-md: 0 6px 16px rgba(2, 6, 23, 0.5), 0 2px 6px rgba(2, 6, 23, 0.35);
+
+  --focus-ring-color: rgba(129, 140, 248, 0.4);
+}
